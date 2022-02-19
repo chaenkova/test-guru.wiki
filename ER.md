@@ -1,5 +1,5 @@
 Welcome to the test-guru wiki!
 
 
-![Diagram](https://user-images.githubusercontent.com/29508193/154813883-2e889cbb-5c09-4d93-b22e-f21ec2b0eb6b.jpg)
+![Untitled Diagram-2](https://user-images.githubusercontent.com/29508193/154816988-44582538-f765-4fab-b43b-5f4ceed6ac36.jpg)
 
