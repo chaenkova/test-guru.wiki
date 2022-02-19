@@ -1,5 +1,5 @@
 Welcome to the test-guru wiki!
 
-This is ER
-![ER drawio](https://user-images.githubusercontent.com/29508193/153725452-624b47a9-e7bc-4113-a41f-26b8b2af724c.png)
+
+![ER](https://user-images.githubusercontent.com/29508193/154809834-7ce5a8a3-7138-4e82-9878-501b3b5de806.png)
 
